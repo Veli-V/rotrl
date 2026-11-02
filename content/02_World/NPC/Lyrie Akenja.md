@@ -14,6 +14,7 @@ tags: ["npc", "dead", "thistletop"]
 
 ## Kohokohtia
 * Istui ruokahuoneessa lukemassa musta kissa sylissään, kun [[Orik Vancaskerkin|Orik]] toi ryhmän hänen luokseen. Ei tiennyt [[Tsuto Kaijitsu|Tsuton]] kuolemasta eikä suostunut päästämään ryhmää Nellin luokse. Kuoli taistelussa, joka syttyi kun häntä yritettiin puhua ympäri. ([[Sessio 11 - Soluttautuminen Thistletopiin]])
+* Lyrien kissafamiliaari Skivver oli hänen ainoa läheinen ystävänsä. Kissa raapi tavaroita ja merkkasi huoneita. Lyrien kuoltua ruokahuoneessa nähtiin elävä kissa, joka saattoi olla Skivver. ([[Sessio 12 - Nellin loppu]])
 
 ## Päiväkirjan tiedot
 

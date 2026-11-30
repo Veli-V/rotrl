@@ -29,3 +29,4 @@ tags: ["location", "sandpoint", "inn", "tavern"]
 * [[Sessio 11 - Soluttautuminen Thistletopiin]]
 * [[Sessio 14 - Malfeshnekorin kaatuminen]] - Sheriffi Hemlock toi uutisen Chopperin paluusta ja murhasta.
 * [[Sessio 15 - Sahan murhat]] - Aamupalalla sheriffi Hemlock kertoi murhasta ja Chopperin paluuta koskevasta huhusta.
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Ryhmä nukkui yön (Long Rest) Rusty Dragonissa.

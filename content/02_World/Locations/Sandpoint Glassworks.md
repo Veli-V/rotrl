@@ -49,3 +49,4 @@ Nellin päiväkirjassa tehtaan alainen salakuljetustunneli yhdistää hänen ja 
 *   [[Appendix 0]]
 * [[Sessio 12 - Nellin loppu]] - Nellin päiväkirjat: reitti tunneleista lasitehtaan kellareihin ja katakombeihin.
 * [[Sessio 15 - Sahan murhat]] - [[Sandpointin tunnelit|Tunneleista]] lasitehtaalle päin johtava käytävä oli tukittu.
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Ghoulien jäljet kulkivat puretun seinämän läpi lasitehtaan sulattamoon ja sieltä rantaan.

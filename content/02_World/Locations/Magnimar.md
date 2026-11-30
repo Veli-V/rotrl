@@ -61,3 +61,4 @@ Päiväkirjan ajankohdan kuvaus:
 *   [[appendix_varisia_lore]]
 *   [[appendix_magnimar_lore]]
 * [[Sessio 12 - Nellin loppu]] - Nelli pakeni kirkon palon jälkeen Magnimariin ja liittyi Skinsaw-kulttiin.
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Fatman's Feedbagin baarimikko luuli Dorran Haskin lähteneen Magnimariin.

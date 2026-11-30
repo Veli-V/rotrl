@@ -18,3 +18,4 @@ Suosittu taverna Sandpointissa. Tunnettu edullisina hintoina ja kotimaisen tunne
 * [[Sessio 02 - Swallowtail Festival]]
 * [[Sessio 15 - Sahan murhat]] - Portsari kertoi [[Dorran Hask]]in pelanneen tavernassa, mutta kadonneen kolme päivää sitten – ehkä [[Magnimar]]iin.
 * [[Sessio 16 - Kuulusteluja ja syötti]] - Valittiin paikaksi, jonne "Dorran Hask" ([[Inko]] naamioituneena) menee pelaamaan murhaajan houkuttelemiseksi.
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Inko pelasi takahuoneessa Dorran Haskiksi naamioituneena; uusi pakka oli tuttu, ja Inko ja Tovak voittivat paljon.

@@ -23,3 +23,4 @@ Epäkuolleita raadonsyöjiä: harmaaihoisia, pitkäraajaisia ja pitkäkynsisiä 
 ## Maininnat
 * [[Sessio 15 - Sahan murhat]]: Ghoulien jäljet johtivat sahalta hautausmaalle; tunneleista löytyi kolme ghoulin ruumista.
 * [[Sessio 16 - Kuulusteluja ja syötti]]: Sheriffi [[Belor Hemlock]] ei innostunut ghoul-löydöistä raportoinnin yhteydessä.
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Ghoulit hyökkäsivät tunneleihin; ryhmä tappoi ghouleja tunneleissa ja kolme Haskin talon katolla. Ghoulin purema paralysoi Makkaran ja Solsta Vinderin.

@@ -28,6 +28,7 @@ tags:
 * Tunnisti [[Shalelu Andosana]]n "nartuksi" (goblinien nimitys) – Shalelu oli tappanut Makkaran veljen. Hiipi Thistletopin sillalla nukkuvan [[Gogmurt]]in vahtitiikeri Tangletoothin viereen ja surmasi sen *Coup de Gracella*. Lorvi downtimen aikana Sandpointin kujilla, tienasi 5 GP ja sai *+5 Knowledge (Local – Sandpoint)*. Nousi tasolle. ([[Sessio 14 - Malfeshnekorin kaatuminen]])
 * Johdatti ryhmää tunneliristeyksessä heittämällä hämähäkkiä – "Minulla on ennustamisen lahja. Tai siis sain tämän ennustajalta." Puolusti Inkoa Arikan syytöksiltä. ([[Sessio 15 - Sahan murhat]])
 * Söi lohta ja nappasi mateen [[Valdemar Fish Market|kalakaupasta]]. Kysyi [[Ibor Thorn]]ilta seitsensakaraisista tähdistä ([[Sihedron-medaljonki|Sihedron]]). Jää Tovakin kanssa vahtimaan murhaajalle viritettyä ansaa. ([[Sessio 16 - Kuulusteluja ja syötti]])
+* Jäi kiinni taian käytöstä oluenjuontikisassa. Kertoi tarinaa "voitosta tynnyrintekijältä". Juoksi ghoulien hajun perässä suoraan niiden keskelle (Wisdom save 2). Heitti *Spider Climbin*, juoksi kiviseinää ylös katolle kolmen ghoulin kimppuun, raahasi grapplaavan ghoulin alas ja jäi paralysoiduksi. Seurasi ruumiinhajuisia jälkiä laiturille ja huomasi Solstan vieressä olleen kynttilän palaneen yllättävän vähän. ([[Sessio 17 - Syötti ja Solstan kohtalo]])
 
 ## Maininnat
 * [[Sessio 06 - Lasitehtaan salaisuudet]]
@@ -40,3 +41,4 @@ tags:
 * [[Sessio 14 - Malfeshnekorin kaatuminen]]
 * [[Sessio 15 - Sahan murhat]] - Seurasi Tovakin kanssa jäljet hautausmaalle ja tunneleihin; ei tunnistanut tunneleita Sandpointin kujien tuntijanakaan.
 * [[Sessio 16 - Kuulusteluja ja syötti]] - Kalakaupan herkut ja kysymys Sihedron-tähdistä.
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Juoksi ghoulien keskelle, kiipesi katolle Spider Climbilla ja paralysoitui taistelussa.

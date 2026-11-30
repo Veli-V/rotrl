@@ -22,3 +22,4 @@ Hämäräperäinen taverna, jossa liikkuu monenlaista väkeä. Huhutaan liittyv�
 ## Maininnat
 *   [[Sessio 04 - Jälkipyykkiä ja uusia tuttavuuksia]] - Sankarit vierailevat täällä. Isko joutuu tappeluun korttipelissä.
 * [[Sessio 15 - Sahan murhat]] - Yksi [[Sandpointin tunnelit|tunneliverkoston]] reiteistä nousee tavernan alle.
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Baarimikko kiisti tunnelit, mutta kaksi puoliörkkiä ohjasi naamioituneen Inkon kellariin, josta lukittu luukku johtaa tunneleihin.

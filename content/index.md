@@ -13,7 +13,7 @@ Tämä on keskitetty hakemisto Pathfinder-kampanjan muistiinpanoille.
 * 🕔 **[[02_World/Timeline/Aikajana|Aikajana]]**: Kampanjan tapahtumat pelin sisäisinä päivinä.
 
 ## Viimeisin sessio
-* [[01_Sessions/Sessio 16 - Kuulusteluja ja syötti|Sessio 16 - Kuulusteluja ja syötti]] (2.11.2026) – Kalakaupan kellariluukku, Vindereiden syytökset, Chopperin saari, Harkerin ja Iborin kirjanpito, Bilivar Wheenin aikajana ja ansa murhaajalle.
+* [[01_Sessions/Sessio 17 - Syötti ja Solstan kohtalo|Sessio 17 - Syötti ja Solstan kohtalo]] (16.11.2026) – Inko Dorran Haskina syöttinä, ghoulit tunneleissa ja katolla, ghastin jäljet, Solsta Vinderin murha ja Theodorin takoma terä.
 
 ## Ryhmän sankarit
 * [[02_World/PC/Inko|Inko]] (Ihminen Sorcerer) – Pelaaja: Helge
@@ -28,4 +28,4 @@ Tämä on keskitetty hakemisto Pathfinder-kampanjan muistiinpanoille.
 * [[02_World/PC/Johan Rayban|Johan Rayban]] – *Väliaikainen hahmo, poistui*
 
 ---
-*Viimeksi päivitetty: 16.11.2026*
+*Viimeksi päivitetty: 30.11.2026*

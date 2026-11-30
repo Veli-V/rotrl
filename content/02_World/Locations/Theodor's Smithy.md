@@ -23,4 +23,4 @@ tags: ["location", "sandpoint", "smith"]
 * 
 
 ## Maininnat
-* 
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Theodor tunnisti murhaterän omaksi takeekseen ja tarkisti kirjanpidosta ostajan maksun (26 kultaa) ja kauppapäivän.

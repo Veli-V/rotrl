@@ -24,3 +24,4 @@ Siisti majatalo, joka sijaitsee kaupungin pohjoisosassa. Majatalon edessä on ka
 ## Maininnat
 * [[Appendix 0]]
 * [[Sessio 14 - Malfeshnekorin kaatuminen]] - Ryhmä odotti täällä kaupungintalon aukeamista.
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Inko ja Tovak suuntasivat pelien jälkeen kohti White Deeriä pisintä reittiä.

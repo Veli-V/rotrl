@@ -28,6 +28,7 @@ Aldernin käytös ja tyyli heijastavat Magnimarin vauraampaa kaupunkikulttuuria.
 * [[Sessio 04 - Jälkipyykkiä ja uusia tuttavuuksia]]
 * [[Sessio 05 - Kirjeitä ja lasinsiruja]]
 * [[Sessio 08 - Katakombien kutsu]]
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Inko kysyi varuskunnassa, onko Aldern näkynyt – ei pariin viikkoon. Murhaterän ostaja oli hienosti pukeutunut ja puhui kuin aatelinen.
 
 
 

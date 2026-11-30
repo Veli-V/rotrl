@@ -29,17 +29,17 @@ Pelaajahahmot löytyvät sivulta [[02_World/PC/Index|Pelaajahahmot]].
 * [[Savah Bevaniky]] (Savah's Armory)
 * [[Shalelu Andosana]] (Metsän vartija) [Auttoi ryhmää Malfeshnekoria vastaan ja johdatti ulos Thistletopista, sessio 14]
 * [[Casp Avertin]] (Edeltävä sheriffi) [Kuollut, surmasi Chopperin viisi vuotta sitten]
-* [[Dorran Hask]] (Tynnyrintekijä) [Yhä kadoksissa; Inko naamioituu hänen näköisekseen syötiksi, sessio 16]
+* [[Dorran Hask]] (Tynnyrintekijä) [Yhä kadoksissa; Inko esiintyi hänenä syöttinä, sessio 17]
 * [[Shayliss Vinder]] (Vinderin viehko tytär) [Kuollut, murhattu sahalla sessiossa 15]
 * [[Shelby Vinder]]  (Vinderin viehko tytär)
-* [[Solsta Vinder]]  (Vinderin viehko vaimo) [Syyttää Inkoa tyttärensä murhasta, hyökkäsi lihakirveen kanssa, sessio 16]
+* [[Solsta Vinder]]  (Vinderin viehko vaimo) [Kuollut – murhattiin kotinsa kellarissa Shaylissin tapaan, sessio 17]
 * [[Vachedi]] (Shoanti-sotilas)
-* [[Ven Vinder]] (Kauppias) [Juo suruaan, umpikännissä, sessio 16]
+* [[Ven Vinder]] (Kauppias) [Leski – menetti tyttärensä ja vaimonsa, sessio 17]
 * [[Vorvashali Voon]] (The Feathered Serpent)
 
 ### Magnimarin asukkaat
 * [[Delek Viskanta]] (Nellin entinen kumppani) [Kuollut Nellin päiväkirjan mukaan]
-* [[Aldern Foxglove]] (Aatelismies Magnimarista)
+* [[Aldern Foxglove]] (Aatelismies Magnimarista) [Ei nähty Sandpointissa pariin viikkoon, sessio 17]
 * [[Allishanda]] (Oopperadiiva)
 
 ### Viholliset ja muut

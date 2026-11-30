@@ -25,3 +25,4 @@ tags: ["location", "sandpoint"]
 * [[Appendix 0]]
 * [[Sessio 15 - Sahan murhat]] - Sheriffin toimistossa käyty kuulustelu sahan kaksoismurhasta.
 * [[Sessio 16 - Kuulusteluja ja syötti]] - Ryhmä raportoi päivän löydöt klo 18 ja suunnitteli ansan murhaajalle yhdessä sheriffin kanssa.
+* [[Sessio 17 - Syötti ja Solstan kohtalo]]: Raportoitiin tapetut ghoulit ja Solsta Vinderin murha; varuskunnassa oli haavoittunut sotilas.

@@ -20,6 +20,7 @@ Tässä on lista kaikista pelatuista sessioista kronologisessa järjestyksessä.
 * [[Sessio 15 - Sahan murhat]] (26.10.2026) - *Shaylissin ja Bannyn murhat sahalla, Sihedron-tähdet, ghoulien jäljet, keltainen Y ja Sandpointin alla kulkevat tunnelit*
 * [[Sessio 16 - Kuulusteluja ja syötti]] (2.11.2026) - *Kalakaupan kellariluukku, Vindereiden suru ja syytökset, Chopperin saari, Harkerin ja Iborin kirjanpito, Bilivar Wheenin aikajana ja ansa murhaajalle*
 * [[Sessio 17 - Syötti ja Solstan kohtalo]] (16.11.2026) - *Inko Dorran Haskina syöttinä, ghoulit tunneleissa ja katolla, ghastin jäljet, Solsta Vinderin murha ja Theodorin takoma terä*
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]] (14.12.2026) - *Foxgloven vakoilijapoika, Halvardin kertomus Foxgloven kartanosta, Arikan muuttuminen ja amputaatio, Pellin perheen surma ja siilon haamut*
 
 ---
 [Takaisin alkuun]([[Index]])

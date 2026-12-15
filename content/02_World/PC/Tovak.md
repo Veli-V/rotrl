@@ -19,6 +19,7 @@ tags: ["pc"]
 * Seurasi verijäljet sahan parvelle ja löysi [[Shayliss Vinder]]in ruumiin. ([[Sessio 15 - Sahan murhat]])
 * Kyseli kalakauppiaalta epäilyttävistä havainnoista ja puhui ryhmän kellariin Inkon kanssa. Kuulusteli [[Ibor Thorn]]ia Bannyn yövuoroista ja tiedusteli tältä [[Lamashtu-kultti|Lamashtusta]]. Vahti [[Ibor Thorn|Iborin]] kodin ovea murron ajan; jää Makkaran kanssa vahtimaan ansan aikana. ([[Sessio 16 - Kuulusteluja ja syötti]])
 * Pelasi Inkon kanssa Hagfishissä ja voitti paljon. Puhui vartijan auttamaan haavoittunutta toveriaan "Dorranin" saattamisen sijaan. Kiipesi Theodorin hartioille ja huitoi ghoulin alas seinältä. Tunnisti voimakkaamman hajun [[Ghast]]iksi. ([[Sessio 17 - Syötti ja Solstan kohtalo]])
+* Ajoi takaa Rusty Dragonista paennutta vakoilijapoikaa. Yritti parantaa [[Arika Avertin|Arikaa]] tuloksetta; Arikan loitsu ei vaikuttanut häneen. Leikkasi Arikalta käden irti. Tunnisti Valon ostaman rohdon hunajateeksi. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 12 - Nellin loppu]]
@@ -27,3 +28,4 @@ tags: ["pc"]
 * [[Sessio 15 - Sahan murhat]] - Tutki murhapaikan ja hautausmaan tunnelit Makkaran kanssa.
 * [[Sessio 16 - Kuulusteluja ja syötti]] - Kuulusteli kalakauppiasta ja Ibor Thornia.
 * [[Sessio 17 - Syötti ja Solstan kohtalo]]: Pelasi Inkon kanssa, puhui vartijan ympäri, kaatoi ghoulin seinältä ja tunnisti ghastin hajun.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

@@ -17,6 +17,8 @@ Sandpointin hevostalli, josta voidaan vuokrata tai ostaa hevosia. Paikkaa hallin
 
 ## Kohokohtia
 * [[Aldern Foxglove]] kutsui ryhmän villisikajahtiin ja tarjosi hevoset tältä tallilta. ([[Sessio 05 - Kirjeitä ja lasinsiruja]])
+* Ryhmä suunnitteli vuokraavansa talleilta hevoset matkaa varten. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 05 - Kirjeitä ja lasinsiruja]]
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

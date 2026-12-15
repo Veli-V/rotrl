@@ -12,6 +12,9 @@ tags: ["npc", "sandpoint"]
 **Kuvaus:** Tummaihoinen, jämäkkä ja velvollisuudentuntoinen mies. Vastaa kaupungin turvallisuudesta. Vasemman käden apulaisena Shoanti-sotilas [[Vachedi]].
 **Historia:** Otti sheriffin tehtävät vastaan [[Casp Avertin]]in kuoleman jälkeen.
 
+## Kohokohtia
+* Kuuli ryhmältä Foxgloven vakoilijapojasta ja suosituksen tunneleiden tukkimisesta; lupasi järjestää tunneleihin karhunrautoja ja epäili Foxgloven olevan Magnimarissa. Neuvoi kysymään pojasta [[Ibor Thorn]]ilta. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
+
 ## Maininnat
 * [[Sessio 01 - Saapuminen Sandpointiin]]
 * [[Sessio 03 - Pääskynpyrstö-festivaali]]
@@ -20,3 +23,4 @@ tags: ["npc", "sandpoint"]
 * [[Sessio 14 - Malfeshnekorin kaatuminen]] - Saapui Rusty Dragoniin kertomaan huhusta, että Chopper on palannut, ja kaupungissa tapahtuneesta murhasta.
 * [[Sessio 15 - Sahan murhat]] - Kutsui ryhmän toimistolleen sahan kaksoismurhan vuoksi, kertasi Chopperin ja Shroudin tarinan eikä usko Chopperin palanneen.
 * [[Sessio 16 - Kuulusteluja ja syötti]] - Otti vastaan ryhmän raportin, oli jo tietoinen tunneleista eikä innostunut ghouleista. Lupasi vartiomiehiä, suojelun Haskin rouvalle sekä vahdit silloille ja luoliin. Oli käynyt kertomassa murhasta myös Harkerin rouvalle.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

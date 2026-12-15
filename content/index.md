@@ -13,7 +13,7 @@ Tämä on keskitetty hakemisto Pathfinder-kampanjan muistiinpanoille.
 * 🕔 **[[02_World/Timeline/Aikajana|Aikajana]]**: Kampanjan tapahtumat pelin sisäisinä päivinä.
 
 ## Viimeisin sessio
-* [[01_Sessions/Sessio 17 - Syötti ja Solstan kohtalo|Sessio 17 - Syötti ja Solstan kohtalo]] (16.11.2026) – Inko Dorran Haskina syöttinä, ghoulit tunneleissa ja katolla, ghastin jäljet, Solsta Vinderin murha ja Theodorin takoma terä.
+* [[01_Sessions/Sessio 18 - Foxgloven vakooja ja siilon haamut|Sessio 18 - Foxgloven vakooja ja siilon haamut]] (14.12.2026) – Foxgloven vakoilijapoika, Halvardin kertomus Foxgloven kartanosta, Arikan muuttuminen ja amputaatio, Pellin perheen surma ja siilon haamut.
 
 ## Ryhmän sankarit
 * [[02_World/PC/Inko|Inko]] (Ihminen Sorcerer) – Pelaaja: Helge
@@ -28,4 +28,4 @@ Tämä on keskitetty hakemisto Pathfinder-kampanjan muistiinpanoille.
 * [[02_World/PC/Johan Rayban|Johan Rayban]] – *Väliaikainen hahmo, poistui*
 
 ---
-*Viimeksi päivitetty: 30.11.2026*
+*Viimeksi päivitetty: 15.12.2026*

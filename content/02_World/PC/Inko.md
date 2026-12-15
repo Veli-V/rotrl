@@ -34,6 +34,7 @@ tags: ["pc"]
 * Paransi Valon *Dying*-tilasta Malfeshnekorin huoneessa. Poltti Tovakin antaman, Lyrien varastosta löytyneen hius- ja kynsipussin (mahdollinen taikakalu, "TK"-lappu), mutta mitään ei tapahtunut. Teki downtimen aikana Valolle hääpukua – vitsaili tehneensä sen siltä varalta, että Valo todella kosii Anekaa. Nousi tasolle. ([[Sessio 14 - Malfeshnekorin kaatuminen]])
 * Puhui ryhmän [[Valdemar Fish Market|kalakaupan]] kellariin Tovakin kanssa. Käytti *Detect Thoughts* -loitsua Vindereiden talon edessä ja kuuli [[Solsta Vinder|Solstan]] aikeen tappaa hänet. Suostui naamioitumaan *Disguise Selfillä* [[Dorran Hask]]iksi syötiksi murhaajalle. Illalla Solsta hyökkäsi häntä kohti kadulle lihakirves kädessä. ([[Sessio 16 - Kuulusteluja ja syötti]])
 * Naamioitui *Disguise Selfillä* [[Dorran Hask]]iksi ja pelasi [[The Hagfish|Hagfishin]] takahuoneessa, uusien naamiointiaan vessassa. Huomasi vaihdetun pakan tutuksi ja huijasi mukana – voitti Tovakin kanssa varsin paljon. Pääsi "Dorranina" [[Fatman's Feedbag]]in kellarin kautta tunneliin, jossa hakkasi luukkua apua huutaen. Kysyi varuskunnassa [[Aldern Foxglove]]n perään. ([[Sessio 17 - Syötti ja Solstan kohtalo]])
+* Huomasi vakoilijapojan seuraavan ryhmää. Naamioitui vartijaksi, otti pojan kiinni ja pelotteli tästä tiedot Foxglovesta. Luki [[Arika Avertin|Arikan]] ajatuksia (ghouleja, ruoskia, Y-kirjaimia) ja yritti lumota hänet tuloksetta. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 00 - Kampanjan Aloitus]]
@@ -54,3 +55,4 @@ tags: ["pc"]
 * [[Sessio 15 - Sahan murhat]] - Sai Hemlockilta Shaylissin yltä löytyneen kirjeen; Arika ja Aneka syyttivät häntä, eikä häntä päästetty Arikan luo.
 * [[Sessio 16 - Kuulusteluja ja syötti]] - Vinderien perhe syyttää häntä murhasta; naamioituu Dorran Haskiksi murhaajan ansaksi.
 * [[Sessio 17 - Syötti ja Solstan kohtalo]]: Toimi Dorran Haskiksi naamioituneena syöttinä, huijasi korttipelissä ja jäi yksin tunneliin.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

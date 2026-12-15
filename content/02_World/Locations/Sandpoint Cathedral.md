@@ -21,6 +21,7 @@ Entinen katedraali paloi traagisesti viisi vuotta sitten (4702 AR), ja silloinen
 * [[Sessio 03 - Pääskynpyrstö-festivaali]]: Pääskynpyrstö-festivaalin juhlapuheet ja perhosten vapautus järjestettiin katedraalin aukiolla. Isä Zantuksen lyömä ukkoskiven merkkiääni osui hetkeen, jolloin goblinit käynnistivät hyökkäyksen katedraalin ympärillä.
 * [[Sessio 07 - Mörköjä kaapissa ja haudanryöstäjiä]]: Seikkailijat kutsuttiin katedraalille uuden gobliiniuhan vuoksi. Isä Zantus ja [[Naffer Vosk]] ohjasivat ryhmän Barett-perheen tragedian jäljille sekä [[Ezakien Tobyn]]in haudanryöstön selvitykseen.
 * [[Sessio 07 - Mörköjä kaapissa ja haudanryöstäjiä]]: Sankarit palasivat raportoimaan katedraalille löydöistään, minkä jälkeen tutkinta laajeni [[Sandpoint Boneyard|hautausmaalle]] ja katakombeihin.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]: Ryhmä haki kirkosta pyhää vettä. Tajuton [[Arika Avertin]] tuotiin kirkkoon käden amputaation jälkeen.
 
 ## Mieleenpainuvat tapahtumat
 * Katedraalin vihkiäisjuhlan huippukohta muuttui sekunneissa kaaokseksi, kun perhosseremonia kääntyi goblinihyökkäykseksi.
@@ -42,3 +43,4 @@ Nelli kertoo kasvaneensa vanhassa kirkossa ja sytyttäneensä sen tuleen kiilatt
 * [[Appendix 0]]
 * [[Sessio 14 - Malfeshnekorin kaatuminen]] - Tovak rukoili kirkossa downtimen aikana.
 * [[Sessio 16 - Kuulusteluja ja syötti]] - Sahan murhien uhrien ruumiit vietiin katedraalille.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

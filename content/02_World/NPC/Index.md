@@ -7,9 +7,9 @@ Pelaajahahmot löytyvät sivulta [[02_World/PC/Index|Pelaajahahmot]].
 * [[Alma Avertin]] (Sandpoint Savories)
 * [[Ameiko Kaijitsu]] (The Rusty Dragon)
 * [[Aneka Avertin]] (Sandpoint Savories)
-* [[Arika Avertin]] (Sandpoint Savories)
+* [[Arika Avertin]] (Sandpoint Savories) [Sairastui puremasta; käsi amputoitu, tajuttomana kirkossa, sessio 18]
 * [[Banny Harker]] (Sahan työmies) [Kuollut, murhattu sahalla sessiossa 15]
-* [[Belor Hemlock]] (Sheriffi) [Tutkii sahan kaksoismurhaa, sessio 15]
+* [[Belor Hemlock]] (Sheriffi) [Tutkii sahan murhia; lupasi karhunrautoja tunneleihin, sessio 18]
 * [[Bethana Corwin]] (The Rusty Dragon)
 * [[Cyrdak Drokkus]] (Sandpoint Theater)
 * [[Chask Haladan]] (Curious Goblinin omistaja)
@@ -23,6 +23,8 @@ Pelaajahahmot löytyvät sivulta [[02_World/PC/Index|Pelaajahahmot]].
 * [[Abstalar Zantus]] (Pappi)
 * [[Jubrayl Vhiski]] (Fatman's Feedbag)
 * [[Kendra Deverin]] (Pormestari)
+* [[Gaven Deverin]] (Pormestarin serkku) [Toi Pellin ryhmän luo, sessio 18]
+* [[Pell Ostrel]] (13-vuotias, Ostrelien vanhin poika) [Perhe tapettu; opasti ryhmän kotitilalleen, sessio 18]
 * [[Lonjiku Kaijitsu]] (Edesmennyt ylimys)
 * [[Naffer Vosk]] (Hautausmaanhoitaja)
 * [[Rynshinn Povalli]] (Vernah’s Fine Clothing)
@@ -39,7 +41,8 @@ Pelaajahahmot löytyvät sivulta [[02_World/PC/Index|Pelaajahahmot]].
 
 ### Magnimarin asukkaat
 * [[Delek Viskanta]] (Nellin entinen kumppani) [Kuollut Nellin päiväkirjan mukaan]
-* [[Aldern Foxglove]] (Aatelismies Magnimarista) [Ei nähty Sandpointissa pariin viikkoon, sessio 17]
+* [[Aldern Foxglove]] (Aatelismies Magnimarista) [Lähetti vakoilijapojan seuraamaan ryhmää; kartanossa nähty vaaleakasvoinen nainen, sessio 18]
+* [[Halvard]] (Ibor Thornin ystävä) [Remontoi Foxgloven kartanoa ja putosi telineiltä, sessio 18]
 * [[Allishanda]] (Oopperadiiva)
 
 ### Viholliset ja muut

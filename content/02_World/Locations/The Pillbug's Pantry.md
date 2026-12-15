@@ -16,6 +16,8 @@ Alkemisti Aliver "Pillbug" Podikerin puoti Sandpointissa.
 
 ## Tapahtumat
 * Yksi [[Sandpointin tunnelit|tunneliverkoston]] reiteistä nousee puodin alle. ([[Sessio 15 - Sahan murhat]])
+* [[Valo]] osti apteekista kalliin kuumelääkkeen ja sai kaupanpäällisiksi hiustenkasvatusrohtoa; [[Tovak]] tunnisti rohdon hunajateeksi. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 15 - Sahan murhat]]: Tunnelireitti puodin alle.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

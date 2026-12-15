@@ -26,8 +26,10 @@ Laaja, vanha ja moneen haarautuva tunneliverkosto Sandpointin alla. Vaikuttaa sa
 
 ## Tapahtumat
 * Ryhmä seurasi [[Ghoul|ghoulien]] ja saappaiden jälkiä tunneleihin. Lounaaseen vievässä haarassa oli selvästi eniten liikettä, ja jäljet suuntasivat kohti Sandpointin keskustaa – suurin osa samojen saappaiden jättämiä. Tunnelista löytyi kolmen ghoulin ruumiit. ([[Sessio 15 - Sahan murhat]])
+* Ryhmä suositteli sheriffi [[Belor Hemlock]]ille tunneleiden tukkimista – aiemmissa yrityksissä liian suureksi urakaksi osoittautunutta – tai edes karhunrautoja hidastamaan ghouleja. Sheriffi lupasi järjestää tunneleihin karhunrautoja. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 15 - Sahan murhat]]: Tunneliverkoston järjestelmällinen kartoitus.
 * [[Sessio 16 - Kuulusteluja ja syötti]]: Kalakaupan kellarista löytyi luukku, joka vastaa tunneleiden päässä ollutta lukittua luukkua. Sheriffi [[Belor Hemlock]] osoittautui jo tietävän tunneleista.
 * [[Sessio 17 - Syötti ja Solstan kohtalo]]: Ghoulit hyökkäsivät tunneleissa vartijoita vastaan; Fatman's Feedbagin kellarista on lukittu luukku tunneleihin, ja metsän puolelta päästiin sisään.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

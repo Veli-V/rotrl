@@ -31,7 +31,7 @@ Hallintoa johtaa Lord-Mayor Haldmeer Grobaras yhdessä Council of Ushersin kanss
 
 Varisialaisille Magnimar on sekä mahdollisuus että riski: kaupungissa on vahva varisialainen läsnäolo, mutta myös ennakkoluuloja ja Sczarni-klaanien toimintaa.
 
-* [[Aldern Foxglove]] on kotoisin Magnimarista.
+* [[Aldern Foxglove]] on kotoisin Magnimarista, ja hänellä on siellä kaupunkiasunto.
 * [[Lonjiku Kaijitsu]]n huhuttiin olevan lähdössä Magnimariin ennen kuolemaansa.
 
 ## Irespan
@@ -55,6 +55,9 @@ Päiväkirjan ajankohdan kuvaus:
 
 [[Nelli Tobyn|Nelli]] kertoo löytäneensä kaupungista [[Skinsaw-kultti|Skinsaw-kultin]], jonka avulla hän jäljitti ja surmasi [[Delek Viskanta|Delekin]]. Hän palkkasi täällä myös [[Orik Vancaskerkin|Orikin]] henkivartijakseen ja [[Lyrie Akenja|Lyrien]] tutkimaan raunioita.
 
+## Kohokohtia
+* Vakoilijapojan mukaan Foxglove lähetti hänet Magnimarista; sheriffi [[Belor Hemlock]] epäilee Foxgloven olevan Magnimarissa. [[Ibor Thorn]]in ystävä [[Halvard]] asuu täällä, ja [[Foxgloven kartano]] on puolentoista päivän matkan päässä Sandpointista Magnimarin suuntaan. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
+
 ## Maininnat
 * [[Nellin päiväkirja]] – Tausta, suhteet ja päiväkirjan aikaiset suunnitelmat.
 *   [[Sessio 04 - Jälkipyykkiä ja uusia tuttavuuksia]] - Aldern kertoo olevansa täältä. Lonjiku on lähdössä tänne.
@@ -62,3 +65,4 @@ Päiväkirjan ajankohdan kuvaus:
 *   [[appendix_magnimar_lore]]
 * [[Sessio 12 - Nellin loppu]] - Nelli pakeni kirkon palon jälkeen Magnimariin ja liittyi Skinsaw-kulttiin.
 * [[Sessio 17 - Syötti ja Solstan kohtalo]]: Fatman's Feedbagin baarimikko luuli Dorran Haskin lähteneen Magnimariin.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

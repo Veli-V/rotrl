@@ -44,6 +44,8 @@
 
 **[[Tickwood]]** - *Metsästysalue*
 
+**[[Foxgloven kartano]]** - *Foxgloven kartano Magnimarin suunnalla* [Kauhea haju ja vaaleakasvoinen nainen ikkunassa, sessio 18]
+
 * [[Riddleport]] – Orikin kotikaupunki
 * [[Nettlewood]] – Bruthazmuksen entinen ansastusalue
 * [[Lost Coast Road]] – Bruthazmuksen ryöstelemä kulkureitti

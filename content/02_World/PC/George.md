@@ -27,6 +27,7 @@ tags: ["pc"]
 * Hoiti [[Makkara]]n verille raavitut kädet session lopussa. ([[Sessio 07 - Mörköjä kaapissa ja haudanryöstäjiä]])
 * Kulki Inkon rinnalla lasitehtaan alla olevissa tunneleissa ja osallistui taisteluihin Sinspawnia vastaan. ([[Sessio 08 - Katakombien kutsu]])
 * Putosi katakombien zombikuoppaan ja menehtyi taistelussa. Hänen ruumiinsa poltettiin kunnianosoituksin Sandpointin rannalla suuren kuntalaisjoukon läsnä ollessa. ([[Sessio 09 - Georgen muisto ja mystinen haltia]])
+* Makkara jäi Rusty Dragoniin selvittelemään "asioita", jotka liittyivät hänen yhteyksiinsä Georgeen. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 00 - Kampanjan Aloitus]]
@@ -39,3 +40,4 @@ tags: ["pc"]
 * [[Sessio 08 - Katakombien kutsu]]
 * [[Sessio 09 - Georgen muisto ja mystinen haltia]]
 * [[Sessio 13 - Malfeshnekorin valtakunta]] - Makkara muisteli Georgen opettaneen, että ihmiset voivat olla hyviä.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

@@ -25,5 +25,9 @@ Ibor löysi murhatut aamulla ja siivosi verta lattialta ryhmän saapuessa. Häne
 * Ei tunnistanut seitsensakaraista tähteä ([[Sihedron-medaljonki|Sihedron]]). [[Lamashtu-kultti|Lamashtusta]] kysyttäessä tiuskaisi: *"Oletteko te jotain perkeleen palvojia?"*
 * Naapuri [[Bilivar Wheen]]in mukaan kaikki todelliset yösahaukset osuvat Iborin kirjanpitoon – Bannyn kirjanpidossa taas on noin viisi merkintää, jolloin saha ei ollutkaan päällä.
 
+## Kohokohtia
+* Ei ollut nähnyt Foxglovea, mutta kertoi ystävänsä [[Halvard]]in remontoineen [[Foxgloven kartano|Foxgloven kartanoa]]. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
+
 ## Maininnat
 * [[Sessio 16 - Kuulusteluja ja syötti]]: Paljastui Bannyn esimieheksi; kuulusteltiin sahalla, ja hänen kotoaan löytyi sahan papereita, joissa allekirjoitukset eivät täsmää.
+* [[Sessio 18 - Foxgloven vakooja ja siilon haamut]]

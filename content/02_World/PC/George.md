@@ -6,7 +6,7 @@ tags: ["pc"]
 
 # George
 
-<img src="../03_Images/George_sketch.png" alt="George sketch" class="portrait" />
+<img src="../03_Images/George.png" alt="George" class="portrait" />
 
 **Pelaaja:** Veli V
 **Tila:** [Kuollut] (Menehtyi katakombeissa)

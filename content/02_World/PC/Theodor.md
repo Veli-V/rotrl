@@ -6,7 +6,7 @@ tags: ["pc"]
 
 # Theodor
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Teodor.png" alt="Theodor" class="portrait" />
 
 **Tyyppi:** Pelaajahahmo
 **Pelaaja:** Mypa

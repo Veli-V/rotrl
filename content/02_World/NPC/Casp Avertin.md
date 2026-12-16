@@ -6,7 +6,7 @@ tags: ["npc", "sandpoint", "dead"]
 
 # Casp Avertin
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Casp_Avertin.png" alt="Casp Avertin" class="portrait" />
 
 **Tyyppi:** NPC
 **Ammatti:** Sheriffi (edeltäjä)

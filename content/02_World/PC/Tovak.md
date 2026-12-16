@@ -6,7 +6,7 @@ tags: ["pc"]
 
 # Tovak
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Tovak.png" alt="Tovak" class="portrait" />
 
 **Tyyppi:** Pelaajahahmo
 **Pelaaja:** Yeerik

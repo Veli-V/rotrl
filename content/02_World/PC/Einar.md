@@ -6,7 +6,7 @@ tags: ["pc"]
 
 # Einar (PC)
 
-<img src="../03_Images/Einar_sketch.png" alt="Einar sketch" class="portrait" />
+<img src="../03_Images/Einar.png" alt="Einar" class="portrait" />
 
 **Tyyppi:** Pelaajahahmo
 **Pelaaja:** Jouni

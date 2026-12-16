@@ -6,7 +6,7 @@ tags: ["npc", "sandpoint", "mystery"]
 
 # Shroud
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Shroud.png" alt="Shroud" class="portrait" />
 
 **Tyyppi:** NPC (tuntematon henkilöllisyys)
 **Sijainti:** [[Sandpoint]]

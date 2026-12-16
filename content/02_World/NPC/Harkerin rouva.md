@@ -6,7 +6,7 @@ tags: ["npc", "sandpoint"]
 
 # Harkerin rouva
 
-<img src="../03_Images/person-placeholder.png" alt="Harkerin rouva" class="portrait" />
+<img src="../03_Images/Harkerin_rouva.png" alt="Harkerin rouva" class="portrait" />
 
 **Tyyppi:** NPC
 **Rooli:** [[Banny Harker]]in leski

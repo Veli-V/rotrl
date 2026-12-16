@@ -6,7 +6,7 @@ tags: ["npc"]
 
 # Pell Ostrel
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Pell_Ostrel.png" alt="Pell Ostrel" class="portrait" />
 
 **Tyyppi:** NPC
 **Ikä:** 13

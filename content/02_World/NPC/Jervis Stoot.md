@@ -6,7 +6,7 @@ tags: ["npc", "dead"]
 
 # Jervis Stoot (Chopper)
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Chopper.png" alt="Jervis Stoot" class="portrait" />
 
 **Rooli:** Sarjamurhaaja (edeltävä historia).
 **Kuvaus:** Tunnettu "Chopperina". Murhasi 25 ihmistä Sandpointissa ja kaiversi heihin outoja merkkejä.

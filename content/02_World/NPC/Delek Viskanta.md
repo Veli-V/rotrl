@@ -6,7 +6,7 @@ tags: ["npc", "dead"]
 
 # Delek Viskanta
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Delek_Viskanta.png" alt="Delek Viskanta" class="portrait" />
 
 **Rooli:** Sandpointilainen asukas (entinen).
 **Kuvaus:** Mies, joka seurusteli [[Nelli Tobyn|Nellin]] kanssa ennen suurta tulipaloa. Hän pakeni Magnimariin. Nellin päiväkirjan mukaan Nelli surmasi hänet siellä.

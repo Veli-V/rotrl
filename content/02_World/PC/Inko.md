@@ -6,7 +6,7 @@ tags: ["pc"]
 
 # Inko Gnito
 
-<img src="../03_Images/Inko_sketch.png" alt="Inko sketch" class="portrait" />
+<img src="../03_Images/Inko.png" alt="Inko" class="portrait" />
 
 **Pelaaja:** Helge
 **Rotu:** Ihminen

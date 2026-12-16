@@ -6,7 +6,7 @@ tags: ["npc"]
 
 # Ezakien Tobyn
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Ezakien_Tobyn.png" alt="Ezakien Tobyn" class="portrait" />
 
 **Rooli:** Entinen Sandpointin korkea pappi.
 **Kuvaus:** Sandpointin katedraalin entinen pappi, joka kuoli traagisessa tulipalossa viisi vuotta sitten. Hänen ottotyttärensä oli kaunis Aasimar nimeltä [[Nelli Tobyn|Nelli]], jonka aiempi GM-liite ilmoittaa kuolleen palossa. Nellin oma päiväkirja kertoo hänen paenneen; lähteet ovat tältä osin ristiriidassa.

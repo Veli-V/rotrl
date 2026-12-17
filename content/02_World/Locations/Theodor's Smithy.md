@@ -6,7 +6,7 @@ tags: ["location", "sandpoint", "smith"]
 
 # Theodor's Smithy
 
-<img src="../03_Images/location_placeholder.png" alt="Theodor's Smithy" class="full-page-image" />
+<img src="../03_Images/location-placeholder.png" alt="Theodor's Smithy" class="full-page-image" />
 
 **Tyyppi:** Sepän verstas.
 **Sijainti:** [[Sandpoint]]

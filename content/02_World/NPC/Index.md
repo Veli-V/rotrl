@@ -35,14 +35,16 @@ Pelaajahahmot löytyvät sivulta [[02_World/PC/Index|Pelaajahahmot]].
 * [[Shayliss Vinder]] (Vinderin viehko tytär) [Kuollut, murhattu sahalla sessiossa 15]
 * [[Shelby Vinder]]  (Vinderin viehko tytär)
 * [[Solsta Vinder]]  (Vinderin viehko vaimo) [Kuollut – murhattiin kotinsa kellarissa Shaylissin tapaan, sessio 17]
+* [[Turch Sterglus]] (Valdemar Fish Market) [Kalakauppias, "Paistoiko siellä aurinko?", sessio 16]
 * [[Vachedi]] (Shoanti-sotilas)
 * [[Ven Vinder]] (Kauppias) [Leski – menetti tyttärensä ja vaimonsa, sessio 17]
 * [[Vorvashali Voon]] (The Feathered Serpent)
 
 ### Magnimarin asukkaat
 * [[Delek Viskanta]] (Nellin entinen kumppani) [Kuollut Nellin päiväkirjan mukaan]
-* [[Aldern Foxglove]] (Aatelismies Magnimarista) [Lähetti vakoilijapojan seuraamaan ryhmää; kartanossa nähty vaaleakasvoinen nainen, sessio 18]
+* [[Aldern Foxglove]] (Aatelismies Magnimarista) [Lähetti vakoilijapojan ([[Billy Brandt]]) seuraamaan ryhmää; kartanossa nähty vaaleakasvoinen nainen, sessio 18]
 * [[Halvard]] (Ibor Thornin ystävä) [Remontoi Foxgloven kartanoa ja putosi telineiltä, sessio 18]
+* [[Billy Brandt]] (Foxgloven vakoilijapoika) [Jäi kiinni ja vietiin tyrmään, sessio 18]
 * [[Allishanda]] (Oopperadiiva)
 
 ### Viholliset ja muut

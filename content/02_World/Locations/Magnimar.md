@@ -56,7 +56,7 @@ Päiväkirjan ajankohdan kuvaus:
 [[Nelli Tobyn|Nelli]] kertoo löytäneensä kaupungista [[Skinsaw-kultti|Skinsaw-kultin]], jonka avulla hän jäljitti ja surmasi [[Delek Viskanta|Delekin]]. Hän palkkasi täällä myös [[Orik Vancaskerkin|Orikin]] henkivartijakseen ja [[Lyrie Akenja|Lyrien]] tutkimaan raunioita.
 
 ## Kohokohtia
-* Vakoilijapojan mukaan Foxglove lähetti hänet Magnimarista; sheriffi [[Belor Hemlock]] epäilee Foxgloven olevan Magnimarissa. [[Ibor Thorn]]in ystävä [[Halvard]] asuu täällä, ja [[Foxgloven kartano]] on puolentoista päivän matkan päässä Sandpointista Magnimarin suuntaan. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
+* [[Billy Brandt|Vakoilijapojan]] mukaan Foxglove lähetti hänet Magnimarista; sheriffi [[Belor Hemlock]] epäilee Foxgloven olevan Magnimarissa. [[Ibor Thorn]]in ystävä [[Halvard]] asuu täällä, ja [[Foxgloven kartano]] on puolentoista päivän matkan päässä Sandpointista Magnimarin suuntaan. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Nellin päiväkirja]] – Tausta, suhteet ja päiväkirjan aikaiset suunnitelmat.

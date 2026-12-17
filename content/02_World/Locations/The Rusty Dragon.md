@@ -18,7 +18,7 @@ tags: ["location", "sandpoint", "inn", "tavern"]
 * [[Aldern Foxglove]]n suunnittelemat villisikajuhlat lykättiin [[Ameiko Kaijitsu]]n toipumisen vuoksi. ([[Sessio 07 - Mörköjä kaapissa ja haudanryöstäjiä]])
 * Ryhmä kokoontui juomaan Georgen muistolle, minkä yhteydessä mystinen [[Johan Rayban]] liittyi ryhmään. ([[Sessio 09 - Georgen muisto ja mystinen haltia]])
 * Ryhmä vietti täällä rauhallisen illan ja lepäsi ennen lähtöä Thistletopiin. ([[Sessio 11 - Soluttautuminen Thistletopiin]])
-* Foxgloven vakoilijapoika tarkkaili ryhmää aamiaisella; poika tapaa öisin pahalta haisevaa miestä majatalon takana. [[Aneka Avertin|Aneka]] tuli tänne kertomaan Arikan sairastumisesta. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
+* Foxgloven [[Billy Brandt|vakoilijapoika]] tarkkaili ryhmää aamiaisella; poika tapaa öisin pahalta haisevaa miestä majatalon takana. [[Aneka Avertin|Aneka]] tuli tänne kertomaan Arikan sairastumisesta. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 01 - Saapuminen Sandpointiin]]

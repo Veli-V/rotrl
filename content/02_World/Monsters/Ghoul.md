@@ -6,7 +6,7 @@ tags: ["monster", "undead"]
 
 # Ghoul
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Ghoul.png" alt="Ghoul" class="portrait" />
 
 ## Yleiskuvaus
 Epäkuolleita raadonsyöjiä: harmaaihoisia, pitkäraajaisia ja pitkäkynsisiä olentoja, jotka kaivautuvat haudoista ja liikkuvat maanalaisissa käytävissä.

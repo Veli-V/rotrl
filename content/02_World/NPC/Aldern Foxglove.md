@@ -23,7 +23,7 @@ Aldernin käytös ja tyyli heijastavat Magnimarin vauraampaa kaupunkikulttuuria.
 
 * Tarjosi seikkailijoille villisikajahdin Tickwoodin metsässä ja antoi [[Einar]]ille parannusjuoman. ([[Sessio 05 - Kirjeitä ja lasinsiruja]])
 * Antoi [[Valo]]lle riiausevinkkejä ja neuvoja aamupalalla. Taputteli [[Inko]]a ja [[Valo]]a ystävällisesti selkään. ([[Sessio 08 - Katakombien kutsu]])
-* Hänen sormustinkukkalogollaan merkitty poika vakoili ryhmää ja kertoi Foxgloven lähettäneen hänet [[Magnimar]]ista. Sheriffi [[Belor Hemlock]] epäilee Foxgloven olevan Magnimarissa. [[Foxgloven kartano|Kartanossa]] on kauhea haju, ja ikkunassa nähtiin vaaleakasvoinen nainen. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
+* Hänen sormustinkukkalogollaan merkitty [[Billy Brandt|poika]] vakoili ryhmää ja kertoi Foxgloven lähettäneen hänet [[Magnimar]]ista. Sheriffi [[Belor Hemlock]] epäilee Foxgloven olevan Magnimarissa. [[Foxgloven kartano|Kartanossa]] on kauhea haju, ja ikkunassa nähtiin vaaleakasvoinen nainen. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 04 - Jälkipyykkiä ja uusia tuttavuuksia]]

@@ -6,7 +6,7 @@ tags: ["monster", "undead"]
 
 # Ghast
 
-<img src="../03_Images/person-placeholder.png" alt="placeholder" class="portrait" />
+<img src="../03_Images/Ghast.png" alt="Ghast" class="portrait" />
 
 ## Yleiskuvaus
 [[Ghoul]]ien voimakkaampi sukulainen: epäkuollut raadonsyöjä, jonka lemu on tavallista ghoulia selvästi pistävämpi. Kuten ghoulien, myös ghastin purema voi lamauttaa (paralysoida) uhrinsa.

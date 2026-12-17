@@ -13,7 +13,7 @@ tags: ["npc", "sandpoint"]
 **Historia:** Otti sheriffin tehtävät vastaan [[Casp Avertin]]in kuoleman jälkeen.
 
 ## Kohokohtia
-* Kuuli ryhmältä Foxgloven vakoilijapojasta ja suosituksen tunneleiden tukkimisesta; lupasi järjestää tunneleihin karhunrautoja ja epäili Foxgloven olevan Magnimarissa. Neuvoi kysymään pojasta [[Ibor Thorn]]ilta. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
+* Kuuli ryhmältä Foxgloven [[Billy Brandt|vakoilijapojasta]] ja suosituksen tunneleiden tukkimisesta; lupasi järjestää tunneleihin karhunrautoja ja epäili Foxgloven olevan Magnimarissa. Neuvoi kysymään pojasta [[Ibor Thorn]]ilta. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 01 - Saapuminen Sandpointiin]]

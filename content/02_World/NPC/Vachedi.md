@@ -17,7 +17,7 @@ tags: ["npc", "sandpoint"]
 Shoanti-sotilas, joka toimii [[Belor Hemlock]]in vasemman käden apulaisena [[Sandpoint Garrison]]issa. Auttaa sheriffin tehtävissä kaupungin turvallisuuden ylläpitämisessä.
 
 ## Kohokohtia
-* Vei Foxgloven vakoilijapojan tyrmään ja kolautti tätä matkalla tahallaan ovenpieleen. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
+* Vei Foxgloven [[Billy Brandt|vakoilijapojan]] tyrmään ja kolautti tätä matkalla tahallaan ovenpieleen. ([[Sessio 18 - Foxgloven vakooja ja siilon haamut]])
 
 ## Maininnat
 * [[Sessio 04 - Jälkipyykkiä ja uusia tuttavuuksia]]

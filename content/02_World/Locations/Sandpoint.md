@@ -52,7 +52,7 @@ tags: ["location", "Sandpoint", "city"]
 31. Wheen's Wagons (pyöräseppä)
 32. [[Scarnetti Mill]] (mylly)
 33. [[The Hagfish]]
-34. [[Valdemar Fish Market]] (kalakauppias)
+34. [[Valdemar Fish Market]] (kalakauppias [[Turch Sterglus]])
 35. Sandpoint Market (kaupungin tori)
 36. [[Sandpoint Meat Market]]
 37. [[The Rusty Dragon]]

@@ -6,7 +6,7 @@ tags: ["monster"]
 
 # Barghest
 
-<img src="../03_Images/lore-placeholder.png" alt="Barghest" class="portrait" />
+<img src="../03_Images/Malfeshnekor.png" alt="Barghest (Malfeshnekor)" class="portrait" />
 
 [[Nelli Tobyn|Nelli]] kutsuu [[Malfeshnekor|Malfeshnekoria]] barghestiksi. Hän kuvaa näkyjensä olentoa valtavaksi hirviöksi, jossa yhdistyvät suden ja goblinin piirteet. Kuvaus koskee Malfeshnekoria; päiväkirja ei anna lajin yleisiä ominaisuuksia.
 

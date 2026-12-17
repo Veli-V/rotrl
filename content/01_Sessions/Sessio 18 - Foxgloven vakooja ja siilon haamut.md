@@ -9,7 +9,7 @@ title: Sessio 18 - Foxgloven vakooja ja siilon haamut
 # Sessio 18 - Foxgloven vakooja ja siilon haamut
 
 ## Aamu Rusty Dragonissa
-Ryhmä heräsi [[The Rusty Dragon|Rusty Dragonista]]. Aamiaispöydässä huomattiin, että nuori poika tarkkaili heitä. Kun poika tajusi jääneensä kiinni, hän juoksi ulos. Baarimikon mukaan poika ei ollut tuttu.
+Ryhmä heräsi [[The Rusty Dragon|Rusty Dragonista]]. Aamiaispöydässä huomattiin, että nuori [[Billy Brandt|poika]] tarkkaili heitä. Kun poika tajusi jääneensä kiinni, hän juoksi ulos. Baarimikon mukaan poika ei ollut tuttu.
 
 [[Tovak]] astui ovesta ulos ja näki pojan pakenevan länteen. Tovak lähti perään, ja poika juoksi katua pitkin ja kääntyi Main Streetille.
 

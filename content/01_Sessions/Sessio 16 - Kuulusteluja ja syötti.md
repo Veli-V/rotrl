@@ -16,7 +16,7 @@ title: Sessio 16 - Kuulusteluja ja syötti
 - Matka jatkui kalakauppaan, jonka alle tunnelit olivat johtaneet.
 
 ## Valdemarin kalakauppa
-[[Valdemar Fish Market|Kalakaupassa]] haisi odotetusti kalalta. Tiskin takana oli vanha kalakauppias, joka tervehti ryhmää huutamalla:
+[[Valdemar Fish Market|Kalakaupassa]] haisi odotetusti kalalta. Tiskin takana oli vanha kalakauppias ([[Turch Sterglus]]), joka tervehti ryhmää huutamalla:
 
 > *"PAISTOIKO SIELLÄ AURINKO?"*
 
